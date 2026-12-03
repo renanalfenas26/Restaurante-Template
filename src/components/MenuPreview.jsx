@@ -58,7 +58,7 @@ function MenuPreview() {
 
                 <div className="menu-actions">
                     <a
-                        href="https://app.anota.ai/m/0-SoZtg3w"
+                        href="/catalogo"
                         target="_blank"
                         rel="noreferrer"
                         className="menu-action menu-action-primary"

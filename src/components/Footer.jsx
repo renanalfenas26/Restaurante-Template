@@ -14,14 +14,14 @@ function Footer() {
             <div className="footer-links">
 
                 <a
-                    href="https://www.instagram.com/apolloshamburgueria/"
+                    href=""
                     target="_blank"
                 >
                     Instagram
                 </a>
 
                 <a
-                    href="https://app.anota.ai/m/0-SoZtg3w"
+                    href="/catalogo"
                     target="_blank"
                 >
                     Pedir Agora

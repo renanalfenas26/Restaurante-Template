@@ -7,7 +7,7 @@ const restaurant = {
 
     instagram: "",
 
-    orderUrl: "",
+    orderUrl: "/catalogo",
 
     logo: "/logo.png",
 

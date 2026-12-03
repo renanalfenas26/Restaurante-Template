@@ -75,7 +75,7 @@ function Hero() {
 
                     <a
 
-                        href="https://app.anota.ai/m/0-SoZtg3w"
+                        href="/catalogo"
 
                         target="_blank"
 

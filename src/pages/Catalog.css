@@ -60,7 +60,7 @@
 
 .catalog-introduction h1 {
     margin-top: 15px;
-    font-size: clamp(2.5rem, 7vw, 5.5rem);
+    font-size: clamp(2.5rem, 7vw, 4.5rem);
     line-height: 0.95;
 }
 

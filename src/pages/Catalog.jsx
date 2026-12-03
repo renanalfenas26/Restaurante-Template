@@ -47,7 +47,7 @@ function Catalog() {
                 <section className="catalog-introduction">
                     <span>MONTE SEU PEDIDO</span>
 
-                    <h1>CATÁLOGO APOLLOS</h1>
+                    <h1>CATÁLOGO DO RESTAURANTE</h1>
 
                     <p>
                         Escolha seus produtos e reserve o pedido para a equipe

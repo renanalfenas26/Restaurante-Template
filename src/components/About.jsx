@@ -23,7 +23,7 @@ function About(){
 
                 >
 
-                    <img src="/burger.png" alt="" />
+                    <img src="/burger2.jpg" alt="" />
 
                 </motion.div>
 

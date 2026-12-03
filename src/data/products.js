@@ -2,20 +2,20 @@ const products = [
     {
         id: 1,
         category: "Hambúrgueres",
-        name: "Apollos Classic",
+        name: "Classic Buguer",
         description:
             "Pão brioche, hambúrguer artesanal, cheddar e molho especial.",
         price: 29.9,
-        image: "/burger.png",
+        image: "/burger2.jpg",
     },
     {
         id: 2,
         category: "Hambúrgueres",
-        name: "Apollos Bacon",
+        name: "Bacon",
         description:
             "Hambúrguer artesanal, bacon crocante, cheddar e cebola caramelizada.",
         price: 34.9,
-        image: "/burger.png",
+        image: "/burger2.jpg",
     },
     {
         id: 3,
@@ -24,7 +24,7 @@ const products = [
         description:
             "Duplo hambúrguer artesanal, cheddar, bacon e molho especial.",
         price: 39.9,
-        image: "/burger.png",
+        image: "/burger2.jpg",
     },
     {
         id: 4,
@@ -33,7 +33,7 @@ const products = [
         description:
             "Apollos Classic acompanhado de batata frita e refrigerante.",
         price: 44.9,
-        image: "/burger.png",
+        image: "/burger2.jpg",
     },
     {
         id: 5,
@@ -42,7 +42,7 @@ const products = [
         description:
             "Apollos Bacon acompanhado de batata frita e refrigerante.",
         price: 49.9,
-        image: "/burger.png",
+        image: "/burger2.jpg",
     },
     {
         id: 6,
@@ -51,7 +51,7 @@ const products = [
         description:
             "Porção de batatas fritas crocantes com tempero especial.",
         price: 14.9,
-        image: "/burger.png",
+        image: "/burger2.jpg",
     },
     {
         id: 7,
@@ -60,7 +60,7 @@ const products = [
         description:
             "Batata frita coberta com cheddar cremoso e bacon crocante.",
         price: 21.9,
-        image: "/burger.png",
+        image: "/burger2.jpg",
     },
     {
         id: 8,
@@ -69,7 +69,7 @@ const products = [
         description:
             "Refrigerante gelado em lata de 350 ml.",
         price: 6,
-        image: "/burger.png",
+        image: "/burger2.jpg",
     },
 ];
 

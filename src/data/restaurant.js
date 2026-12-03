@@ -1,13 +1,13 @@
 const restaurant = {
-    name: "Apollos Hamburgueria",
+    name: "Hamburgueria",
 
     slogan: "Muito mais do que hambúrgueres.",
 
-    whatsapp: "5521973944958",
+    whatsapp: "",
 
-    instagram: "https://www.instagram.com/apolloshamburgueria/",
+    instagram: "",
 
-    orderUrl: "https://app.anota.ai/m/0-SoZtg3w",
+    orderUrl: "",
 
     logo: "/logo.png",
 

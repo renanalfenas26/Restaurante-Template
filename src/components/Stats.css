@@ -1,0 +1,64 @@
+.stats{
+
+    background:#0d0d0d;
+
+    padding:70px 8%;
+}
+
+.stats-card{
+
+    max-width:1200px;
+
+    margin:auto;
+
+    display:flex;
+
+    justify-content:space-around;
+
+    align-items:center;
+
+    background:#171717;
+
+    border:1px solid rgba(255,255,255,.05);
+
+    border-radius:25px;
+
+    padding:55px;
+
+    box-shadow:0 30px 80px rgba(0,0,0,.45);
+
+}
+
+.stats-card div{
+
+    text-align:center;
+}
+
+.stats-card h2{
+
+    font-family:"Bebas Neue";
+
+    color:#f5c242;
+
+    font-size:4rem;
+
+    margin-bottom:10px;
+}
+
+.stats-card span{
+
+    color:#bfbfbf;
+
+}
+
+@media(max-width:850px){
+
+.stats-card{
+
+flex-direction:column;
+
+gap:45px;
+
+}
+
+}

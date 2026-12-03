@@ -1,0 +1,95 @@
+.reviews{
+
+    background:#111;
+
+    text-align:center;
+
+}
+
+.reviews span{
+
+    color:#F5C242;
+
+    letter-spacing:4px;
+
+    font-weight:bold;
+
+}
+
+.reviews h2{
+
+    font-family:"Bebas Neue";
+
+    font-size:4.5rem;
+
+    margin:20px 0;
+
+}
+
+.reviews>div>p{
+
+    color:#c5c5c5;
+
+    margin-bottom:70px;
+
+}
+
+.review-grid{
+
+    display:grid;
+
+    grid-template-columns:repeat(auto-fit,minmax(320px,1fr));
+
+    gap:35px;
+
+}
+
+.review-card{
+
+    background:#1a1a1a;
+
+    border-radius:25px;
+
+    padding:40px;
+
+    border:1px solid rgba(255,255,255,.05);
+
+    transition:.3s;
+
+}
+
+.review-card:hover{
+
+    transform:translateY(-10px);
+
+    box-shadow:0 25px 60px rgba(0,0,0,.4);
+
+}
+
+.stars{
+
+    display:flex;
+
+    justify-content:center;
+
+    gap:5px;
+
+    margin-bottom:20px;
+
+}
+
+.review-card p{
+
+    color:#d5d5d5;
+
+    line-height:1.8;
+
+    margin-bottom:25px;
+
+}
+
+.review-card strong{
+
+    color:#F5C242;
+
+}

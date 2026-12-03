@@ -1,0 +1,57 @@
+.footer{
+
+    background:#090909;
+
+    text-align:center;
+
+    padding:80px 8%;
+
+}
+
+.footer img{
+
+    width:90px;
+
+    margin:auto;
+
+    margin-bottom:25px;
+
+}
+
+.footer p{
+
+    color:#bdbdbd;
+
+    max-width:500px;
+
+    margin:auto;
+
+    line-height:1.8;
+
+}
+
+.footer-links{
+
+    margin:35px 0;
+
+    display:flex;
+
+    justify-content:center;
+
+    gap:30px;
+
+}
+
+.footer-links a{
+
+    color:#f5c242;
+
+    font-weight:bold;
+
+}
+
+.footer small{
+
+    color:#666;
+
+}

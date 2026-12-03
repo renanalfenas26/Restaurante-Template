@@ -1,0 +1,81 @@
+.cta{
+
+    padding:120px 8%;
+
+    background:#0b0b0b;
+
+}
+
+.cta-box{
+
+    max-width:1200px;
+
+    margin:auto;
+
+    background:linear-gradient(135deg,#f5c242,#d89d12);
+
+    border-radius:40px;
+
+    padding:80px;
+
+    text-align:center;
+
+    color:#111;
+
+}
+
+.cta span{
+
+    font-weight:bold;
+
+    letter-spacing:4px;
+
+}
+
+.cta h2{
+
+    font-family:"Bebas Neue";
+
+    font-size:5rem;
+
+    line-height:.9;
+
+    margin:30px 0;
+
+}
+
+.cta p{
+
+    max-width:650px;
+
+    margin:auto;
+
+    line-height:1.8;
+
+    margin-bottom:45px;
+
+}
+
+.cta a{
+
+    display:inline-block;
+
+    background:#111;
+
+    color:#fff;
+
+    padding:18px 45px;
+
+    border-radius:50px;
+
+    font-weight:bold;
+
+    transition:.3s;
+
+}
+
+.cta a:hover{
+
+    transform:translateY(-5px);
+
+}

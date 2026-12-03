@@ -1,0 +1,91 @@
+.status-bar{
+
+    width:100%;
+
+    padding:12px 8%;
+
+    background:#141414;
+
+    border-bottom:1px solid rgba(255,255,255,.05);
+
+}
+
+.status-container{
+
+    max-width:1400px;
+
+    margin:auto;
+
+    display:flex;
+
+    justify-content:space-between;
+
+    align-items:center;
+
+}
+
+.status-info span{
+
+    font-size:.8rem;
+
+    font-weight:bold;
+
+    letter-spacing:2px;
+
+}
+
+.status-info p{
+
+    margin-top:5px;
+
+    color:#bdbdbd;
+
+}
+
+.status-button{
+
+    background:#F5C242;
+
+    color:#111;
+
+    padding:12px 25px;
+
+    border-radius:40px;
+
+    font-weight:bold;
+
+    transition:.3s;
+
+}
+
+.status-button:hover{
+
+    transform:translateY(-2px);
+
+}
+
+.open{
+
+    border-top:3px solid #2ecc71;
+
+}
+
+.closed{
+
+    border-top:3px solid #ff5c5c;
+
+}
+
+@media(max-width:850px){
+
+.status-container{
+
+flex-direction:column;
+
+gap:15px;
+
+text-align:center;
+
+}
+
+}

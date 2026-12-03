@@ -61,7 +61,7 @@ function About(){
 
                     </p>
 
-                    <a href="https://app.anota.ai/m/0-SoZtg3w">
+                    <a href="/catalogo">
 
                         PEDIR AGORA
 

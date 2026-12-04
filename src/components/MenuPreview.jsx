@@ -1,12 +1,15 @@
 import { motion } from "framer-motion";
 import { Link } from "react-router-dom";
 import products from "../data/products.js";
+import restaurant from "../data/restaurant.js";
 import "./MenuPreview.css";
 
 function MenuPreview() {
     const featuredProducts = products
         .filter((product) => product.category === "Hambúrgueres")
         .slice(0, 3);
+
+        const { orderUrl } = restaurant;
 
     return (
         <section className="menu" id="menu">
@@ -58,7 +61,7 @@ function MenuPreview() {
 
                 <div className="menu-actions">
                     <a
-                        href="/catalogo"
+                        href={orderUrl}
                         target="_blank"
                         rel="noreferrer"
                         className="menu-action menu-action-primary"

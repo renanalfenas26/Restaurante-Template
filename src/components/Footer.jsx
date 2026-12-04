@@ -1,6 +1,9 @@
 import "./Footer.css";
+import restaurant from "../data/restaurant.js";
 
 function Footer() {
+
+    const {orderUrl} = restaurant;
     return (
         <footer className="footer" id="contato">
 
@@ -21,7 +24,7 @@ function Footer() {
                 </a>
 
                 <a
-                    href="/catalogo"
+                    href={orderUrl}
                     target="_blank"
                 >
                     Pedir Agora

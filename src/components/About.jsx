@@ -1,7 +1,10 @@
 import { motion } from "framer-motion";
 import "./About.css";
+import restaurant from "../data/restaurant.js";
 
 function About(){
+
+    const {orderUrl} = restaurant;
 
     return(
 
@@ -61,7 +64,7 @@ function About(){
 
                     </p>
 
-                    <a href="/catalogo">
+                    <a href={orderUrl} className="btn">
 
                         PEDIR AGORA
 

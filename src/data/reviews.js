@@ -1,7 +1,7 @@
 const reviews = [
 
     {
-        name: "Carlos",
+        name: "Carlos Gomes",
         stars: 5,
         text: "Melhor hambúrguer da região."
     },

@@ -1,25 +1,8 @@
 import { motion } from "framer-motion";
 import { Star } from "lucide-react";
 import "./Reviews.css";
+import reviews from "../data/reviews.js";
 
-const reviews = [
-    {
-        name: "Carlos Henrique",
-        text: "Um dos melhores hambúrgueres que já comi. Atendimento excelente e ingredientes de qualidade."
-    },
-    {
-        name: "Amanda Oliveira",
-        text: "Sempre que peço na Apollos fico impressionada com a qualidade. Recomendo muito!"
-    },
-    {
-        name: "Matheus Souza",
-        text: "Hambúrguer enorme, sabor incrível e entrega rápida. Vale muito a pena."
-    },
-    {
-        name: "Carlos de Souza",
-        text: "Hambúrguer enorme, sabor incrível e entrega rápida. Vale muito a pena."
-    }
-];
 
 function Reviews() {
     return (

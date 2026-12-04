@@ -1,7 +1,10 @@
 import { motion } from "framer-motion";
+import restaurant from "../data/restaurant.js";
 import "./Hero.css";
 
 function Hero() {
+
+    const { orderUrl } = restaurant;
 
     return (
 
@@ -75,7 +78,7 @@ function Hero() {
 
                     <a
 
-                        href="/catalogo"
+                        href={orderUrl}
 
                         target="_blank"
 

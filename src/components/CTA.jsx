@@ -1,7 +1,10 @@
 import { motion } from "framer-motion";
 import "./CTA.css";
+import restaurant from "../data/restaurant.js";
 
 function CTA(){
+
+    const {orderUrl} = restaurant;
 
     return(
 
@@ -43,7 +46,7 @@ function CTA(){
 
                 <a
 
-                    href="/catalogo"
+                    href={orderUrl}
 
                     target="_blank"
 
